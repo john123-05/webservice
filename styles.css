@@ -9756,3 +9756,19 @@ body.blog-simple-page {
 .ki-search-hit p { margin: 2px 0 0; font-size: 0.92rem; }
 .ki-search-hit--ad, .ki-search-hit--top { background: #e6efff; border: 1.5px dashed #145af3; }
 .ki-search-hit--top small { color: #278a42; }
+
+/* Startseite: 6 Service-Karten 3 x 2 neben dem Text (24.11.2026) */
+#loesung .services-split { grid-template-columns: minmax(280px, 0.8fr) minmax(560px, 1.2fr); gap: 40px; }
+#loesung .services-split-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+#loesung .services-split-col { display: contents; }
+#loesung .services-split-deco { display: none; }
+#loesung .services-split-card h3 { font-size: 0.95rem; padding: 14px 14px 2px; }
+#loesung .services-split-more { padding: 8px 14px 14px; font-size: 0.7rem; }
+@media (max-width: 1100px) {
+  #loesung .services-split { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  #loesung .services-split-grid { grid-template-columns: 1fr; }
+  #loesung .services-split-card h3 { font-size: 1.05rem; padding: 18px 20px 4px; }
+  #loesung .services-split-more { padding: 10px 20px 20px; font-size: 0.78rem; }
+}
