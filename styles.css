@@ -9772,3 +9772,10 @@ body.blog-simple-page {
   #loesung .services-split-card h3 { font-size: 1.05rem; padding: 18px 20px 4px; }
   #loesung .services-split-more { padding: 10px 20px 20px; font-size: 0.78rem; }
 }
+/* Startseite: Karten leicht versetzt, mittlere Spalte tiefer (25.11.2026) */
+#loesung .services-split-grid { align-items: start; padding-bottom: 40px; }
+#loesung .services-split-col > .services-split-card:nth-child(2) { position: relative; top: 40px; }
+@media (max-width: 640px) {
+  #loesung .services-split-grid { padding-bottom: 0; }
+  #loesung .services-split-col > .services-split-card:nth-child(2) { top: 0; }
+}
