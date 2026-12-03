@@ -108,10 +108,6 @@
   "en": "at the <strong>top of Google</strong> with <strong>local SEO</strong>"
  },
  {
-  "de": "Erfahrungen mit ImpressRank",
-  "en": "What clients say about ImpressRank"
- },
- {
   "de": "★★★★★",
   "en": "★★★★★"
  },
@@ -150,10 +146,6 @@
  {
   "de": "liftpictures.com",
   "en": "liftpictures.com"
- },
- {
-  "de": "Zur Fallstudie",
-  "en": "View case study"
  },
  {
   "de": "„Wirklich kompetente Zusammenarbeit, Vorschläge und Wünsche wurden sofort umgesetzt. Bin wirklich zufrieden und gebe gern eine Empfehlung weiter!\"",
@@ -3918,5 +3910,17 @@
  {
   "de": "<a href=\"/google-ads\">Google Ads, die Kunden bringen</a>",
   "en": "<a href=\"/google-ads\">Google Ads that win customers</a>"
+ },
+ {
+  "de": "Erfahrungen<br/>mit ImpressRank",
+  "en": "What clients say<br/>about ImpressRank"
+ },
+ {
+  "de": "Was Unternehmen über die Zusammenarbeit mit uns sagen.",
+  "en": "Reviews from businesses we work with."
+ },
+ {
+  "de": "Zur Fallstudie <span aria-hidden=\"true\">→</span>",
+  "en": "View case study <span aria-hidden=\"true\">→</span>"
  }
 ]
