@@ -10034,3 +10034,11 @@ body.blog-simple-page {
     align-items: flex-start;
   }
 }
+
+/* Erfahrungen direkt unter „zwei Dinge“: beide weiß, darum oben weniger Abstand */
+.two-things-section:has(+ .ir-testi-bunt) {
+  padding-bottom: clamp(40px, 4vw, 56px);
+}
+.two-things-section + .ir-testi-bunt {
+  padding-top: clamp(16px, 2.5vw, 36px);
+}
