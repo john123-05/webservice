@@ -10079,3 +10079,52 @@ body.blog-simple-page {
     transform: none;
   }
 }
+
+/* Erfahrungen etwas ruhiger (wie schausteller-marketing.de):
+   kräftigere Überschrift, „Zur Fallstudie“ als schlichter Link neben
+   liftpictures.com statt eigenem Knopf (Karten werden dadurch nicht künstlich hoch). */
+.ir-testi-bunt .ir-testi-head h2 {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.04;
+}
+.ir-testi-bunt .ir-testi-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+.ir-testi-bunt .ir-testi-case {
+  align-self: auto;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #101a33;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(16, 26, 51, 0.3);
+  text-underline-offset: 3px;
+}
+.ir-testi-bunt .ir-testi-case:hover {
+  background: none;
+  color: var(--primary, #145af3);
+  text-decoration-color: currentColor;
+}
+@media (max-width: 760px) {
+  .ir-testi-bunt .ir-testi-head {
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .ir-testi-bunt .ir-testi-head h2 {
+    font-size: 2.05rem;
+  }
+  .ir-testi-bunt .testimonial-card {
+    padding: 22px 20px;
+  }
+  .ir-testi-bunt .testimonial-quote {
+    font-size: 0.93rem;
+    line-height: 1.6;
+  }
+}

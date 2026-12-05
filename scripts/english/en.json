@@ -132,10 +132,6 @@
   "en": "Liftpictures Fotosysteme"
  },
  {
-  "de": "liftpictures.com",
-  "en": "liftpictures.com"
- },
- {
   "de": "„Wirklich kompetente Zusammenarbeit, Vorschläge und Wünsche wurden sofort umgesetzt. Bin wirklich zufrieden und gebe gern eine Empfehlung weiter!\"",
   "en": "“A truly competent collaboration. Suggestions and requests were implemented right away. I am really happy and gladly recommend them!”"
  },
@@ -3888,10 +3884,6 @@
   "en": "Reviews from businesses we work with."
  },
  {
-  "de": "Zur Fallstudie <span aria-hidden=\"true\">→</span>",
-  "en": "View case study <span aria-hidden=\"true\">→</span>"
- },
- {
   "de": "Ich baue dir einen digitalen Auftritt, der dir in deiner Region planbar Neukunden bringt. Von Anfang bis Ende, professionell umgesetzt und auf dein Unternehmen zugeschnitten.",
   "en": "I build you an online presence that brings you new customers in your area, reliably. From start to finish, done professionally and tailored to your business."
  },
@@ -3930,5 +3922,9 @@
  {
   "de": "Google-Ads-Kampagne am Schreibtisch",
   "en": "Google Ads campaign at the desk"
+ },
+ {
+  "de": "<a class=\"testimonial-author-business\" href=\"https://www.liftpictures.com/\" rel=\"noopener\" target=\"_blank\">liftpictures.com</a><a class=\"ir-testi-case\" href=\"seo#liftcs\">Zur Fallstudie <span aria-hidden=\"true\">→</span></a>",
+  "en": "<a class=\"testimonial-author-business\" href=\"https://www.liftpictures.com/\" rel=\"noopener\" target=\"_blank\">liftpictures.com</a><a class=\"ir-testi-case\" href=\"seo#liftcs\">View case study <span aria-hidden=\"true\">→</span></a>"
  }
 ]
