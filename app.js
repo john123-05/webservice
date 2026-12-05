@@ -68,29 +68,37 @@ const initLanguageSwitch = () => {
 
   const locale = getLocale();
   const targets = getLanguageTargets();
-  const wrapper = document.createElement('div');
-  wrapper.className = 'language-switch-wrap';
 
-  const heading = document.createElement('h4');
-  heading.textContent = locale === 'en' ? 'Language' : 'Sprache';
-
-  const switcher = document.createElement('div');
+  const switcher = document.createElement('nav');
   switcher.className = 'language-switch';
-  switcher.setAttribute('aria-label', locale === 'en' ? 'Language switch' : 'Sprachwechsel');
+  switcher.setAttribute('aria-label', locale === 'en' ? 'Language' : 'Sprache');
+  switcher.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>';
 
-  const deLink = document.createElement('a');
-  deLink.href = targets.de;
-  deLink.textContent = 'DE';
-  if (targets.current === 'de') deLink.classList.add('is-active');
+  const makeLink = (code, href, label) => {
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = code;
+    link.lang = code.toLowerCase();
+    link.setAttribute('aria-label', label);
+    if (targets.current === code.toLowerCase()) {
+      link.classList.add('is-active');
+      link.setAttribute('aria-current', 'true');
+    }
+    return link;
+  };
+  const sep = document.createElement('span');
+  sep.className = 'language-switch-sep';
+  sep.setAttribute('aria-hidden', 'true');
+  sep.textContent = '/';
+  switcher.append(makeLink('DE', targets.de, 'Deutsch'), sep, makeLink('EN', targets.en, 'English'));
 
-  const enLink = document.createElement('a');
-  enLink.href = targets.en;
-  enLink.textContent = 'EN';
-  if (targets.current === 'en') enLink.classList.add('is-active');
-
-  switcher.append(deLink, enLink);
-  wrapper.append(heading, switcher);
-  footerGrid.appendChild(wrapper);
+  const social = footerGrid.querySelector('.footer-social');
+  if (social) {
+    switcher.classList.add('language-switch--social');
+    social.appendChild(switcher);
+  } else {
+    (footerGrid.firstElementChild || footerGrid).appendChild(switcher);
+  }
 };
 
 const initMenu = () => {

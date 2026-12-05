@@ -10187,3 +10187,12 @@ body.blog-simple-page {
   .blog-teaser-card:nth-child(even) .blog-teaser-ipad{transform:rotateY(-12deg) rotateX(5deg) rotateZ(1deg)}
 }
 @media (prefers-reduced-motion:reduce){.blog-teaser-ipad{transition:none}}
+
+/* Sprachumschalter im Footer, schlicht neben Social Media (05.12.2026) */
+.footer .language-switch{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:0;width:auto;background:none;border:0;border-radius:0;font-size:.85rem;font-weight:700;color:#8a9bb0}
+.footer .language-switch svg{width:16px;height:16px;margin-right:2px;fill:none;stroke:#8a9bb0;stroke-width:1.6}
+.footer .language-switch a{display:inline;width:auto;height:auto;min-width:0;padding:2px 0;border-radius:0;background:none;box-shadow:none;color:#8a9bb0;font-size:inherit;font-weight:inherit;text-decoration:none;transition:color .2s ease}
+.footer .language-switch a:hover{color:var(--primary)}
+.footer .language-switch a.is-active{background:none;box-shadow:none;color:#0e2238}
+.footer .language-switch-sep{color:#c5d0dc;font-weight:400}
+.footer-social .language-switch--social{margin:0 0 0 6px;padding-left:16px;border-left:1px solid var(--line);height:36px}
