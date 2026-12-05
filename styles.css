@@ -10143,7 +10143,11 @@ body.blog-simple-page {
 .ir-kontakt-name{font-size:1.85rem;font-weight:800;letter-spacing:-0.02em;line-height:1.1}
 .ir-kontakt-themen{margin-top:6px;font-size:.88rem;line-height:1.45;opacity:.92}
 @media (max-width:760px){
-  .ir-kontakt-inner{grid-template-columns:1fr;gap:30px}
-  .ir-kontakt-card{width:100%;max-width:320px;justify-self:center}
+  .ir-kontakt-inner{grid-template-columns:1fr;gap:22px}
+  .ir-kontakt-text{display:contents}
+  .ir-kontakt-text h2{margin:0;order:1}
+  .ir-kontakt-lead,.ir-kontakt-liste{display:none}
+  .ir-kontakt-card{order:2;width:100%;max-width:320px;justify-self:center}
+  .ir-kontakt-text .btn{order:3;justify-self:center}
   .ir-kontakt-name{font-size:1.6rem}
 }
