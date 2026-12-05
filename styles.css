@@ -10042,3 +10042,40 @@ body.blog-simple-page {
 .two-things-section + .ir-testi-bunt {
   padding-top: clamp(16px, 2.5vw, 36px);
 }
+
+/* --------------------------------------------------------------------------
+   Erfahrungen auf dem Handy/Tablet: Wisch-Reihe statt untereinander
+   (links/rechts wischen, nächste Karte schaut rechts hervor), damit man beim
+   Runterscrollen nicht an allen Karten vorbei muss.
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .ir-testi-bunt .container[data-testi-row] {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    gap: 14px;
+    width: 100%;
+    max-width: none;
+    margin: -10px 0 -24px;
+    padding: 10px 4vw 24px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 4vw;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ir-testi-bunt .container[data-testi-row]::-webkit-scrollbar {
+    display: none;
+  }
+  .ir-testi-bunt .container[data-testi-row] > * {
+    flex: 0 0 min(82vw, 340px);
+    min-width: 0;
+    margin-top: 0 !important;
+    scroll-snap-align: start;
+  }
+  .ir-testi-bunt .testimonial-card:hover {
+    transform: none;
+  }
+}
