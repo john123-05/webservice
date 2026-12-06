@@ -10129,30 +10129,6 @@ body.blog-simple-page {
   }
 }
 
-/* Ansprechpartner (Startseite, vor den häufigen Fragen) */
-.ir-kontakt-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(36px,6vw,88px);align-items:center;max-width:1040px}
-.ir-kontakt-text h2{margin:0 0 16px;font-weight:800;letter-spacing:-0.025em;line-height:1.1}
-.ir-kontakt-lead{margin:0 0 20px;color:var(--muted);font-size:1.05rem;line-height:1.6;max-width:34em}
-.ir-kontakt-liste{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
-.ir-kontakt-liste li{position:relative;padding-left:30px;color:var(--ink);line-height:1.5}
-.ir-kontakt-liste li::before{content:"";position:absolute;left:0;top:.2em;width:19px;height:19px;border-radius:50%;background:var(--soft-blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145af3' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/11px no-repeat}
-.ir-kontakt-card{position:relative;margin:0;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:linear-gradient(165deg,#f4f7ff 0%,#e3ecff 100%);box-shadow:0 24px 50px rgba(13,38,70,.14)}
-.ir-kontakt-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;mix-blend-mode:multiply}
-.ir-kontakt-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 22px;color:#fff;background:linear-gradient(to top,rgba(9,20,42,.94) 0%,rgba(9,20,42,.72) 48%,rgba(9,20,42,0) 100%);display:grid;gap:3px}
-.ir-kontakt-rolle{font-size:.85rem;font-weight:600;opacity:.92}
-.ir-kontakt-name{font-size:1.85rem;font-weight:800;letter-spacing:-0.02em;line-height:1.1}
-.ir-kontakt-themen{margin-top:6px;font-size:.88rem;line-height:1.45;opacity:.92}
-@media (max-width:760px){
-  .ir-kontakt-inner{grid-template-columns:1fr;gap:22px}
-  .ir-kontakt-text{display:contents}
-  .ir-kontakt-text h2{margin:0;order:1}
-  .ir-kontakt-lead,.ir-kontakt-liste{display:none}
-  .ir-kontakt-card{order:2;width:100%;max-width:320px;justify-self:center}
-  .ir-kontakt-text .btn{order:3;justify-self:center}
-  .ir-kontakt-name{font-size:1.6rem}
-}
-
-
 /* Blog-Vorschau: echtes iPad mit Artikel, Vorschautext daneben, abwechselnd links/rechts (05.12.2026) */
 .blog-teaser-grid{grid-template-columns:1fr;gap:clamp(56px,8vw,100px);max-width:940px;margin:0 auto;padding:10px 0 20px}
 .blog-teaser-card{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(36px,7vw,90px);align-items:center;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible;perspective:1500px;transform:none}
@@ -10196,3 +10172,40 @@ body.blog-simple-page {
 .footer .language-switch a.is-active{background:none;box-shadow:none;color:#0e2238}
 .footer .language-switch-sep{color:#c5d0dc;font-weight:400}
 .footer-social .language-switch--social{margin:0 0 0 6px;padding-left:16px;border-left:1px solid var(--line);height:36px}
+
+/* Ansprechpartner nach Baulig Consulting: zentrierter Kopf, Porträtkarte 2:3 mit Verlauf, Steckbrief daneben (06.12.2026) */
+.ir-kontakt{position:relative;overflow:hidden;background:#fff}
+.ir-kontakt::before,.ir-kontakt::after{content:"";position:absolute;width:260px;height:260px;pointer-events:none;background-image:radial-gradient(rgba(20,90,243,.16) 1.6px,transparent 1.8px);background-size:18px 18px;-webkit-mask-image:radial-gradient(closest-side,#000 40%,transparent);mask-image:radial-gradient(closest-side,#000 40%,transparent)}
+.ir-kontakt::before{left:-40px;top:38%}
+.ir-kontakt::after{right:-30px;bottom:6%}
+.ir-kontakt-head{position:relative;text-align:center;max-width:900px;margin-bottom:clamp(32px,4vw,52px)}
+.ir-kontakt-head h2{margin:0 0 12px;font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.ir-kontakt-head p{margin:0;color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.25rem)}
+.ir-kontakt-inner{position:relative;display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center;max-width:1000px}
+.ir-kontakt-card{position:relative;margin:0;aspect-ratio:2/3;border-radius:14px;overflow:hidden;border:1px solid #dedede;background:#0e1a30;box-shadow:0 7px 30px -10px rgba(133,153,162,.5),0 30px 60px -30px rgba(13,38,70,.35)}
+.ir-kontakt-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .65s ease-in-out}
+.ir-kontakt-card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.85;background:linear-gradient(to top,rgba(0,0,0,.8) 0%,rgba(0,0,0,.7) 10%,rgba(0,0,0,0) 55%);transition:transform .3s ease,opacity .3s ease}
+.ir-kontakt-card:hover img{transform:scale(1.05)}
+.ir-kontakt-card:hover::before{opacity:.95}
+.ir-kontakt-card figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 28px 30px;color:#fff;display:grid}
+.ir-kontakt-rolle{font-size:.92rem;font-weight:600;opacity:.95;margin-bottom:4px}
+.ir-kontakt-name{font-size:clamp(1.9rem,3vw,2.35rem);font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.ir-kontakt-themen{margin-top:16px;font-size:.95rem;font-weight:500;line-height:1.5;opacity:.95}
+.ir-kontakt-panel{display:flex;flex-direction:column;align-items:flex-start}
+.ir-kontakt-lead{margin:0 0 26px;font-size:clamp(1.15rem,1.8vw,1.35rem);font-weight:600;line-height:1.5;color:var(--ink);padding-left:20px;border-left:3px solid var(--primary)}
+.ir-kontakt-fakten{margin:0 0 30px;width:100%;display:grid;border-top:1px solid var(--line)}
+.ir-kontakt-fakten div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ir-kontakt-fakten dt{font-size:.9rem;font-weight:700;color:var(--ink)}
+.ir-kontakt-fakten dd{margin:0;font-size:.95rem;line-height:1.5;color:var(--muted)}
+.ir-kontakt-fakten a{color:var(--primary);font-weight:600;text-decoration:none}
+.ir-kontakt-fakten a:hover{text-decoration:underline}
+.ir-kontakt-wege{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (max-width:820px){
+  .ir-kontakt-inner{grid-template-columns:1fr;gap:24px}
+  .ir-kontakt-card{width:100%;max-width:330px;justify-self:center}
+  .ir-kontakt-panel{align-items:center}
+  .ir-kontakt-lead,.ir-kontakt-fakten{display:none}
+  .ir-kontakt-head h2{font-size:1.9rem}
+  .ir-kontakt::before,.ir-kontakt::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){.ir-kontakt-card img{transition:none}}
