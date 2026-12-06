@@ -10209,3 +10209,17 @@ body.blog-simple-page {
   .ir-kontakt::before,.ir-kontakt::after{display:none}
 }
 @media (prefers-reduced-motion:reduce){.ir-kontakt-card img{transition:none}}
+
+/* Standort & Markt: eigene, saubere Karte aus OpenStreetMap-Daten (06.12.2026) */
+.site-location-section{background:#eceef1}
+.site-location-section::before{background:url("assets/standort-karte-desktop.webp") 72% center / cover no-repeat}
+.site-location-section::after{border-color:var(--loc-frame,rgba(17,20,24,.14))}
+@media (max-width:980px){
+  .site-location-section{background:#eceef1}
+  .site-location-section::before{background:url("assets/standort-karte-mobile.webp") center bottom / cover no-repeat}
+}
+@media (max-width:640px){
+  .site-location-section::before{background:url("assets/standort-karte-mobile.webp") center bottom / cover no-repeat}
+}
+html[lang="en"] .site-location-section::before{background-image:url("assets/standort-karte-desktop-en.webp")}
+@media (max-width:980px){html[lang="en"] .site-location-section::before{background-image:url("assets/standort-karte-mobile-en.webp")}}

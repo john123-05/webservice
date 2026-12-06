@@ -420,10 +420,6 @@
   "en": "Book your free call now"
  },
  {
-  "de": "Unser Standort.",
-  "en": "Where we are."
- },
- {
   "de": "Wo sitzt ImpressRank? Das Marketing Büro sitzt in Bad Salzuflen bei Bielefeld. Unsere Prozesse haben wir so digitalisiert, dass wir komplette Website-Produktionen per Telefon und Video-Konferenz abwickeln können.",
   "en": "Where is ImpressRank based? Our office is in Bad Salzuflen, Germany. Our processes are fully digital, so we can run complete website projects by phone and video call."
  },
@@ -4022,5 +4018,9 @@
  {
   "de": "01522 9274863",
   "en": "+49 1522 9274863"
+ },
+ {
+  "de": "Unser Standort und Markt.",
+  "en": "Where we are and where we work."
  }
 ]
